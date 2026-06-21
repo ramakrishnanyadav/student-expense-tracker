@@ -1,0 +1,37 @@
+{
+  "budgets": {
+    "2026-06": 1500.0
+  },
+  "expenses": [
+    {
+      "date": "2026-06-01",
+      "amount": 250.0,
+      "category": "Food",
+      "id": "55e027c2"
+    },
+    {
+      "date": "2026-06-03",
+      "amount": 400.0,
+      "category": "Travel",
+      "id": "5f90aa94"
+    },
+    {
+      "date": "2026-06-05",
+      "amount": 199.0,
+      "category": "Recharge",
+      "id": "47912796"
+    },
+    {
+      "date": "2026-06-10",
+      "amount": 320.0,
+      "category": "Food",
+      "id": "d5d7e7c7"
+    },
+    {
+      "date": "2026-06-15",
+      "amount": 150.0,
+      "category": "Other",
+      "id": "a5608598"
+    }
+  ]
+}
